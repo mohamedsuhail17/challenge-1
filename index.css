@@ -1,0 +1,102 @@
+*,
+*::before,
+*::after{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: #141514;
+    color: hsl(0, 0%, 100%);
+    /* font-size: 0.5rem; */
+   
+}
+.container{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding: 2em;
+    
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+
+    background-color: #1F1F1F;
+    min-width: 480px;
+    width:100%;
+    min-height: 100%;
+    padding: 2em;
+    
+}
+
+img{
+    border-radius: 50px;
+}
+
+h3{
+    margin: .4em;
+}
+h5{
+    margin-bottom: 1em;
+    white-space: nowrap;
+}
+
+.profile{
+    margin-bottom: 0.25em;
+    padding: 1.2em;
+}
+.address{
+    color: hsl(73, 72%, 67%);
+}
+.btns{
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.4em;
+    align-items: center;
+    min-width: 100%;
+   
+}
+
+.btns a{
+    width:60%;
+    border-radius: 8px;
+    background-color: hsl(0, 0%, 20%);
+    color:hsl(0, 0%, 91%);
+    padding: 0.6em;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+a:hover{
+    background-color:#a9ec58 ;
+    color: black;
+}
+
+.sentence{
+    color: hsl(0, 0%, 71%);
+}
+
+@media screen and (max-width:768px){
+    .card{
+   
+    padding: 1em;
+    max-width: 480px;
+    width:100%;
+    max-height: 100%;
+}
+.container{
+    padding:1em;
+    min-height: 100vh;
+    min-width: 100vw;
+    
+}
+
+}
+
